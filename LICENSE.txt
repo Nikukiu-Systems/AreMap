@@ -1,0 +1,55 @@
+「あれマップ」利用条件
+開発元　にくきぅSYSTEMs
+
+無料利用と業務利用
+「あれマップ」は無料でご利用いただけます。業務での利用は原則として認めていません。ただし、利用成果を掲載する記事やページなどで、使用したアプリとして「あれマップ」を紹介し、公式製品ページへのリンクを掲載する場合は、業務でも無料でご利用いただけます。
+公式製品ページ　https://nsys.studiol.co.uk/software/aremap.html
+
+改変・再配布
+法令で認められる場合や開発元の許可を得た場合を除き、「あれマップ」本体、配布ファイルおよびソースコードの改変・再配布は認めていません。アプリを紹介する際は、公式製品ページへのリンクを共有できます。
+
+地図画像の公開
+個人で「あれマップ」で保存した地図画像をSNSやWebサイトなどに掲載する場合は、公開に必要な権利があり、Minecraftの利用ガイドラインなどで認められる範囲で共有できます。
+地図画像を公開・掲載する際は、画像に入っている透かしを残してください。加工やトリミングをする場合も、透かしを消したり、隠したり、切り落としたりしないでください。
+Minecraft利用ガイドライン　https://www.minecraft.net/ja-jp/usage-guidelines
+
+商業媒体への掲載・お問い合わせ
+商業雑誌などで「あれマップ」を紹介したり、「あれマップ」で作成した地図画像を掲載したりする場合は、掲載前に、開発元のにくきぅSYSTEMsまでお問い合わせフォームからご連絡ください。改変・再配布の許可に関するお問い合わせも、同じフォームをご利用いただけます。
+お問い合わせフォーム　https://ws.formzu.net/dist/S609564659/
+開発元公式サイト　https://nsys.studiol.co.uk/
+
+同梱ソフトウェア
+同梱するJavaランタイムとJavaFXには、それぞれのライセンスが適用されます。各コンポーネントのライセンス条件をご確認ください。
+本利用条件は、同梱される第三者ソフトウェアについて、その各ライセンスが認める使用、改変、再配布その他の権利を制限するものではありません。
+
+Minecraftとの関係と地図の表示
+「あれマップ」はMinecraftの非公式ツールです。MojangおよびMicrosoftの承認を受けておらず、両社とは提携していません。
+セーブデータの内容や状態によって、地図の一部が表示されなかったり、ゲーム内の見え方と異なったりする場合があります。すべてのワールドの読み込みや表示内容の正確さを保証するものではありません。
+
+AreMap Terms of Use
+Developer: Nikukiu-SYSTEMs
+
+Free and business use
+AreMap is free to use. Business use is generally prohibited. You may use AreMap for business at no charge if the article, page, or other material presenting the results identifies AreMap as the application used and links to its official product page.
+Official product page: https://nsys.studiol.co.uk/software/aremap.html
+
+Modification and redistribution
+Modification and redistribution of the AreMap application, distribution files, and source code are prohibited except where permitted by law or authorized by the developer. You may share the official product page when introducing the application.
+
+Publishing map images
+Individuals may share map images saved with AreMap on social media, websites, or similar platforms if they have the rights needed to publish them and the intended use is permitted by the applicable Minecraft guidelines.
+Keep the watermark visible when sharing or publishing map images. Do not remove it, cover it, or crop it out when editing an image.
+Minecraft Usage Guidelines: https://www.minecraft.net/en-us/usage-guidelines
+
+Commercial publications and contact
+If you plan to feature AreMap or publish map images created with it in a commercial magazine or similar publication, contact Nikukiu-SYSTEMs through the contact form before publication. You may also use this form to request permission to modify or redistribute AreMap.
+Contact form: https://ws.formzu.net/dist/S609564659/
+Developer website: https://nsys.studiol.co.uk/
+
+Bundled software
+The bundled Java runtime and JavaFX are subject to their respective licenses. Refer to the license terms for each component.
+These terms do not restrict any rights granted by the applicable licenses for bundled third-party software, including rights to use, modify, or redistribute that software.
+
+Minecraft affiliation and map display
+AreMap is an unofficial Minecraft tool. It is not approved by or affiliated with Mojang or Microsoft.
+Depending on the contents and condition of the save data, parts of the map may be missing or look different from the game. AreMap does not guarantee that it can open every world or that the map display will be accurate.
