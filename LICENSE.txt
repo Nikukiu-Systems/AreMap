@@ -3,7 +3,7 @@
 
 無料利用と業務利用
 「あれマップ」は無料でご利用いただけます。業務での利用は原則として認めていません。ただし、利用成果を掲載する記事やページなどで、使用したアプリとして「あれマップ」を紹介し、公式製品ページへのリンクを掲載する場合は、業務でも無料でご利用いただけます。
-公式製品ページ　https://nsys.studiol.co.uk/software/aremap.html
+公式製品ページ　https://nsys.studiol.co.uk/software/aremap/aremap.html
 
 改変・再配布
 法令で認められる場合や開発元の許可を得た場合を除き、「あれマップ」本体、配布ファイルおよびソースコードの改変・再配布は認めていません。アプリを紹介する際は、公式製品ページへのリンクを共有できます。
@@ -22,6 +22,32 @@ Minecraft利用ガイドライン　https://www.minecraft.net/ja-jp/usage-guidel
 同梱するJavaランタイムとJavaFXには、それぞれのライセンスが適用されます。各コンポーネントのライセンス条件をご確認ください。
 本利用条件は、同梱される第三者ソフトウェアについて、その各ライセンスが認める使用、改変、再配布その他の権利を制限するものではありません。
 
+Microsoft Visual C++ Runtime
+
+本ソフトウェアには、Microsoft Corporationの
+Microsoft Visual C++ Runtimeが同梱されています。
+
+利用者は、適用法令または当該コンポーネントに適用される
+ライセンスによって認められる場合を除き、当該コンポーネントの
+技術的制限を回避し、逆アセンブル、逆コンパイル、または
+リバースエンジニアリングしてはなりません。
+
+利用者は、当該コンポーネントに付されたMicrosoftまたは
+その提供者の著作権表示その他の通知を削除、最小化、
+遮蔽または改変してはなりません。
+
+利用者は、当該コンポーネントを単独の製品として提供したり、
+Microsoftの商標を、Microsoftによる提供または推奨を
+示唆する方法で使用したりしてはなりません。
+
+Microsoft Visual C++ Runtimeは、適用法令で許される範囲で
+現状のまま提供されます。開発元による本ソフトウェアの
+保証またはサポートは、Microsoftによる保証または
+サポートを意味しません。
+
+本条項は、適用法令または同梱される第三者ソフトウェアの
+ライセンスによって利用者に認められる権利を制限しません。
+
 Minecraftとの関係と地図の表示
 「あれマップ」はMinecraftの非公式ツールです。MojangおよびMicrosoftの承認を受けておらず、両社とは提携していません。
 セーブデータの内容や状態によって、地図の一部が表示されなかったり、ゲーム内の見え方と異なったりする場合があります。すべてのワールドの読み込みや表示内容の正確さを保証するものではありません。
@@ -31,7 +57,7 @@ Developer: Nikukiu-SYSTEMs
 
 Free and business use
 AreMap is free to use. Business use is generally prohibited. You may use AreMap for business at no charge if the article, page, or other material presenting the results identifies AreMap as the application used and links to its official product page.
-Official product page: https://nsys.studiol.co.uk/software/aremap.html
+Official product page: https://nsys.studiol.co.uk/software/aremap/aremap.html
 
 Modification and redistribution
 Modification and redistribution of the AreMap application, distribution files, and source code are prohibited except where permitted by law or authorized by the developer. You may share the official product page when introducing the application.
@@ -49,6 +75,33 @@ Developer website: https://nsys.studiol.co.uk/
 Bundled software
 The bundled Java runtime and JavaFX are subject to their respective licenses. Refer to the license terms for each component.
 These terms do not restrict any rights granted by the applicable licenses for bundled third-party software, including rights to use, modify, or redistribute that software.
+
+Microsoft Visual C++ Runtime
+
+This software includes Microsoft Visual C++ Runtime components
+from Microsoft Corporation.
+
+You may not circumvent technical limitations in, disassemble,
+decompile, or reverse engineer those components except to the
+extent permitted by applicable law or by the license applicable
+to the components.
+
+You may not remove, minimize, block, or modify any copyright
+notices or other notices of Microsoft or its suppliers in those
+components.
+
+You may not provide those components as a stand-alone product
+or use Microsoft trademarks in a manner that suggests Microsoft
+provides or endorses your product.
+
+To the extent permitted by applicable law, the Microsoft Visual
+C++ Runtime is provided as is. Any warranty or support provided
+by the developer for this software does not constitute a warranty
+or support provided by Microsoft.
+
+These terms do not restrict any rights granted to you by
+applicable law or by the licenses applicable to bundled
+third-party software.
 
 Minecraft affiliation and map display
 AreMap is an unofficial Minecraft tool. It is not approved by or affiliated with Mojang or Microsoft.

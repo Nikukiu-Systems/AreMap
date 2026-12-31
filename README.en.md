@@ -1,18 +1,21 @@
 [日本語](README.md) | [English](README.en.md)
 
-**Map a world that stretches as far as you can explore.**
+**Helping you find your way in the world.**
 
-# AreMap
+# A Tool for Mapping “That”
 
-AreMap is a mapping tool that lets you view a game world from above.<br>
-Open a Minecraft Java Edition save to see its generated and saved Overworld as a color-coded map of oceans, grasslands, deserts, and more.
+(...or “AreMap” for short)
 
-No mods are required, and save data is opened read-only. AreMap supports Japanese and English.
+AreMap is a mapping tool that lets you view “that game's” world from above.<br>
+Open world data stored in a Minecraft Java Edition save to display the Overworld as a color-coded map.
+
+No mods are required. You can export the visible map area or the entire map as a PNG image. AreMap supports Japanese and English.
 
 > **AreMap is an unofficial Minecraft tool. It is not approved by or affiliated with Mojang or Microsoft.**
 
 ## Contents
 
+- [World data](#world-data)
 - [Screen](#screen)
 - [Main features](#main-features)
 - [PNG export examples](#png-export-examples)
@@ -23,6 +26,15 @@ No mods are required, and save data is opened read-only. AreMap supports Japanes
 - [Biome name source](#biome-name-source)
 - [Developer](#developer)
 
+## World data
+
+AreMap treats world data as read-only and is designed to prioritize Minecraft's operation and data preservation. It does not modify Minecraft itself or world data.
+
+The map is not a real-time view; it displays the world as of the latest saved data. If loading fails, for example during Minecraft's automatic saving, wait about a minute and try again.
+
+PNG images can be saved in the application's default folder or in a location of your choice. To prevent accidental overwrites, images cannot be saved inside a world save folder.<br>
+Back up your world before migrating it to another Minecraft version.
+
 ## Screen
 
 <a href="docs/images/map-preview_01.webp"><img src="docs/images/map-preview_01.webp" alt="AreMap screen with menus, a pumpkin icon, and a red flag on the map" width="500"></a>
@@ -30,14 +42,14 @@ No mods are required, and save data is opened read-only. AreMap supports Japanes
 ### Screen overview
 
 - Title bar: displays the **application name and the open world name**.
-- Menu bar: **File**, **Move**, **View**, **Language**, and **Help**.
+- Menu bar: **File**, **Navigate**, **View**, **Language**, and **Help**.
 - Main area: displays the **map**.
 - Window: drag the edges to resize it. The visible map area changes with the window size.
 
 ### Map markers
 
 - Pumpkin icon: the player's last saved position in the Overworld, when available.
-- Flag: the world's initial spawn point. It is red by default; its color can be changed from the View menu.
+- Flag: the world's initial spawn point. It is red by default; its color can be changed from the View menu. AreMap264 restores the selected color the next time you start the application.
 
 ## Main features
 
@@ -65,19 +77,40 @@ No mods are required, and save data is opened read-only. AreMap supports Japanes
 ## Requirements
 
 - Windows 11
-- A world saved with Minecraft Java Edition 26.3
+- AreMap264: a world saved with a Minecraft Java Edition 26.3, 26.4, or 26.4.1 release
+- AreMap263: a world saved with Minecraft Java Edition 26.3
+
+AreMap264 may also load other 26.x releases provisionally after you review the warning and agree to continue. Map accuracy is not guaranteed, and loading may take longer because the disk cache is not used.<br>
+Snapshots, worlds whose versions cannot be determined, and world data from versions outside the 26.x series cannot be opened.
 
 ## Download
 
-For Minecraft Java Edition 26.3 — Ver.1.0.0
+### AreMap264 Ver.1.0.0
 
-### Setup version (EXE)
+Supports Minecraft Java Edition 26.3, 26.4, and 26.4.1 releases.
 
-Follow the on-screen instructions to install.
+Please review the [AreMap264 terms of use](LICENSE.txt) before downloading. By downloading from the links below, you agree to the terms of use.
+
+The AreMap264 links will be available after the official release.
+
+- **[[Setup version (EXE)](https://github.com/Nikukiu-Systems/AreMap/releases/download/264-v1.0.0/AreMap264-1_0_0-Setup.exe)]**
+- **[[Portable version (ZIP)](https://github.com/Nikukiu-Systems/AreMap/releases/download/264-v1.0.0/AreMap264-1_0_0.zip)]**
+- [Corresponding source code for bundled software](https://github.com/Nikukiu-Systems/AreMap/releases/download/264-v1.0.0/AreMap264-1_0_0-ThirdPartySources.zip)
+
+### AreMap263 Ver.1.0.0
+
+Supports Minecraft Java Edition 26.3.
+
+Please review the [AreMap263 terms of use](https://github.com/Nikukiu-Systems/AreMap/blob/263-v1.0.0/LICENSE.txt) before downloading. By downloading from the links below, you agree to the terms of use.
+
+#### Setup version (EXE) <span style="color: red; font-weight: normal;">Recommended!</span>
+
+Follow the on-screen instructions to install it in a location of your choice.<br>
+A desktop shortcut is created to launch the application.
 
 **[[Download](https://github.com/Nikukiu-Systems/AreMap/releases/download/263-v1.0.0/AreMap263-1_0_0-Setup.exe)]**
 
-### Portable version (ZIP)
+#### Portable version (ZIP)
 
 No installation required. Extract it to a folder of your choice and use it from there.
 
@@ -95,9 +128,9 @@ For instructions, the user guide, and product information, visit the [official p
 
 ## Terms of Use and Bundled Software Licenses
 
-See [LICENSE.txt](LICENSE.txt) for the terms of use. Keep the watermark visible when sharing or publishing map images.
+See the terms of use for [AreMap264](LICENSE.txt) or [AreMap263](https://github.com/Nikukiu-Systems/AreMap/blob/263-v1.0.0/LICENSE.txt), as applicable. Keep the watermark visible when sharing or publishing map images.
 
-Bundled third-party software is subject to its respective licenses. Corresponding source code is available as `AreMap263-1_0_0-ThirdPartySources.zip` from [GitHub Releases](https://github.com/Nikukiu-Systems/AreMap/releases). <br>
+Bundled third-party software is subject to its respective licenses. Corresponding source code is available from each version's GitHub Release.<br>
 See `THIRD-PARTY-SOURCES.txt` and `runtime-portable/legal/` in the distribution for licenses and notices.
 
 ## Biome name source
